@@ -61,18 +61,6 @@ I'm a DevOps Engineer focused on **building reliable cloud infrastructure, autom
   <img src="https://img.shields.io/badge/Helm-0F1689?style=flat&logo=helm&logoColor=white" alt="Helm">
 </p>
 
-### 🔐 DevSecOps & Security
-
-<p>
-  <img src="https://img.shields.io/badge/Trivy-1904DA?style=flat&logo=aqua&logoColor=white" alt="Trivy">
-  <img src="https://img.shields.io/badge/Gitleaks-111111?style=flat&logo=github&logoColor=white" alt="Gitleaks">
-  <img src="https://img.shields.io/badge/Checkov-111111?style=flat&logo=checkmarx&logoColor=white" alt="Checkov">
-  <img src="https://img.shields.io/badge/Semgrep-4B32C3?style=flat&logo=semgrep&logoColor=white" alt="Semgrep">
-  <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=flat&logo=sonarqube&logoColor=white" alt="SonarQube">
-  <img src="https://img.shields.io/badge/TFLint-111111?style=flat&logo=terraform&logoColor=white" alt="TFLint">
-  <img src="https://img.shields.io/badge/OWASP%20ZAP-00549E?style=flat&logo=owasp&logoColor=white" alt="OWASP ZAP">
-</p>
-
 ### 📊 Monitoring & Observability
 
 <p>
@@ -86,6 +74,22 @@ I'm a DevOps Engineer focused on **building reliable cloud infrastructure, autom
   <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white" alt="PowerShell">
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white" alt="Bash">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
+</p>
+
+---
+
+## 🔐 DevSecOps & Security
+
+Integrating security into CI/CD pipelines, infrastructure provisioning, container workflows, and application development.
+
+<p>
+  <img src="https://img.shields.io/badge/Trivy-1904DA?style=flat&logo=aqua&logoColor=white" alt="Trivy">
+  <img src="https://img.shields.io/badge/Gitleaks-111111?style=flat&logo=github&logoColor=white" alt="Gitleaks">
+  <img src="https://img.shields.io/badge/Checkov-111111?style=flat&logo=checkmarx&logoColor=white" alt="Checkov">
+  <img src="https://img.shields.io/badge/Semgrep-4B32C3?style=flat&logo=semgrep&logoColor=white" alt="Semgrep">
+  <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=flat&logo=sonarqube&logoColor=white" alt="SonarQube">
+  <img src="https://img.shields.io/badge/TFLint-111111?style=flat&logo=terraform&logoColor=white" alt="TFLint">
+  <img src="https://img.shields.io/badge/OWASP%20ZAP-00549E?style=flat&logo=owasp&logoColor=white" alt="OWASP ZAP">
 </p>
 
 ---
